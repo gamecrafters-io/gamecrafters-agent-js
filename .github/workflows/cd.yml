@@ -3,7 +3,7 @@
 # package must trust this workflow first:
 #
 #   npm trust github @gamecrafters/agents --file cd.yml \
-#     --repo gamecrafters-io/agents-typescript --allow-publish
+#     --repo gamecrafters-io/gamecrafters-agents-js --allow-publish
 name: Continuous deployment
 
 on:

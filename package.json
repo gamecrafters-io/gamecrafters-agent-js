@@ -1,5 +1,5 @@
 {
-  "name": "agents-typescript",
+  "name": "gamecrafters-agents-js",
   "version": "0.0.1",
   "description": "TypeScript libraries for building AI agents, workflows, and retrieval-augmented applications.",
   "license": "MIT",
@@ -11,13 +11,13 @@
     "typescript",
     "rag"
   ],
-  "homepage": "https://github.com/gamecrafters-io/agents-typescript",
+  "homepage": "https://github.com/gamecrafters-io/gamecrafters-agents-js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gamecrafters-io/agents-typescript.git"
+    "url": "git+https://github.com/gamecrafters-io/gamecrafters-agents-js.git"
   },
   "bugs": {
-    "url": "https://github.com/gamecrafters-io/agents-typescript/issues"
+    "url": "https://github.com/gamecrafters-io/gamecrafters-agents-js/issues"
   },
   "private": true,
   "type": "module",

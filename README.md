@@ -16,9 +16,9 @@
   <p>
     <a href="#usage">Usage</a>
     &middot;
-    <a href="https://github.com/gamecrafters-io/agents-typescript/issues/new">Report a bug</a>
+    <a href="https://github.com/gamecrafters-io/gamecrafters-agents-js/issues/new">Report a bug</a>
     &middot;
-    <a href="https://github.com/gamecrafters-io/agents-typescript/issues/new">Suggest a feature</a>
+    <a href="https://github.com/gamecrafters-io/gamecrafters-agents-js/issues/new">Suggest a feature</a>
   </p>
 </div>
 
@@ -271,6 +271,6 @@ This project is licensed under the MIT License.
 [npm-shield]: https://img.shields.io/npm/v/@gamecrafters/agents.svg?style=for-the-badge
 [npm-url]: https://www.npmjs.com/package/@gamecrafters/agents
 [node-shield]: https://img.shields.io/node/v/@gamecrafters/agents.svg?style=for-the-badge
-[issues-shield]: https://img.shields.io/github/issues/gamecrafters-io/agents-typescript.svg?style=for-the-badge
-[issues-url]: https://github.com/gamecrafters-io/agents-typescript/issues
+[issues-shield]: https://img.shields.io/github/issues/gamecrafters-io/gamecrafters-agents-js.svg?style=for-the-badge
+[issues-url]: https://github.com/gamecrafters-io/gamecrafters-agents-js/issues
 [license-shield]: https://img.shields.io/npm/l/@gamecrafters/agents.svg?style=for-the-badge

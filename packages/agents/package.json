@@ -15,14 +15,14 @@
     "embeddings",
     "chromadb"
   ],
-  "homepage": "https://github.com/gamecrafters-io/agents-typescript#readme",
+  "homepage": "https://github.com/gamecrafters-io/gamecrafters-agents-js#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gamecrafters-io/agents-typescript.git",
+    "url": "git+https://github.com/gamecrafters-io/gamecrafters-agents-js.git",
     "directory": "packages/agents"
   },
   "bugs": {
-    "url": "https://github.com/gamecrafters-io/agents-typescript/issues"
+    "url": "https://github.com/gamecrafters-io/gamecrafters-agents-js/issues"
   },
   "private": false,
   "type": "module",
