@@ -7,7 +7,7 @@ build/
 # Turborepo
 .turbo/
 
-# Copies of the root README and LICENSE that packages/agents packs while
+# Copies of the root README and LICENSE that packages/agent packs while
 # publishing
-packages/agents/README.md
-packages/agents/LICENSE
+packages/agent/README.md
+packages/agent/LICENSE

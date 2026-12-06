@@ -1,9 +1,9 @@
-# Publishes @gamecrafters/agents to npm, then a GitHub Release, for each v*
+# Publishes @gamecrafters/agent to npm, then a GitHub Release, for each v*
 # tag. npm authenticates the publish through trusted publishing, so the
 # package must trust this workflow first:
 #
-#   npm trust github @gamecrafters/agents --file cd.yml \
-#     --repo gamecrafters-io/gamecrafters-agents-js --allow-publish
+#   npm trust github @gamecrafters/agent --file cd.yml \
+#     --repo gamecrafters-io/gamecrafters-agent-js --allow-publish
 name: Continuous deployment
 
 on:
@@ -46,7 +46,7 @@ jobs:
         env:
           VERSION: ${{ github.ref_name }}
         run: |
-          package_version="$(node -p 'require("./packages/agents/package.json").version')"
+          package_version="$(node -p 'require("./packages/agent/package.json").version')"
           if [[ "${VERSION}" != "v${package_version}" ]]; then
             printf '::error::Tag %s does not match package version %s.\n' \
               "${VERSION}" "${package_version}" >&2
@@ -56,11 +56,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Publish @gamecrafters/agents
+      - name: Publish @gamecrafters/agent
         env:
           VERSION: ${{ github.ref_name }}
         run: |
-          spec="@gamecrafters/agents@${VERSION#v}"
+          spec="@gamecrafters/agent@${VERSION#v}"
           # A version that is already on npm, such as the first one, which is
           # published by hand, still gets its GitHub Release. npm view prints
           # nothing for a missing version and fails for a missing package.
@@ -68,7 +68,7 @@ jobs:
             echo "::notice::${spec} is already on npm, so it isn't published again."
             exit 0
           fi
-          args=(--workspace @gamecrafters/agents)
+          args=(--workspace @gamecrafters/agent)
           if [[ "${VERSION}" == *-* ]]; then
             args+=(--tag next)
           fi

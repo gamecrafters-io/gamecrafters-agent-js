@@ -1,5 +1,5 @@
 {
-  "name": "@gamecrafters/agents",
+  "name": "@gamecrafters/agent",
   "version": "0.0.3",
   "description": "Stateful AI agents with tool calling, session memory, evaluation, and retrieval-augmented generation.",
   "license": "MIT",
@@ -15,14 +15,14 @@
     "embeddings",
     "chromadb"
   ],
-  "homepage": "https://github.com/gamecrafters-io/gamecrafters-agents-js#readme",
+  "homepage": "https://github.com/gamecrafters-io/gamecrafters-agent-js#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gamecrafters-io/gamecrafters-agents-js.git",
-    "directory": "packages/agents"
+    "url": "git+https://github.com/gamecrafters-io/gamecrafters-agent-js.git",
+    "directory": "packages/agent"
   },
   "bugs": {
-    "url": "https://github.com/gamecrafters-io/gamecrafters-agents-js/issues"
+    "url": "https://github.com/gamecrafters-io/gamecrafters-agent-js/issues"
   },
   "private": false,
   "type": "module",
@@ -49,7 +49,7 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "prepublishOnly": "turbo run build --filter=@gamecrafters/agents...",
+    "prepublishOnly": "turbo run build --filter=@gamecrafters/agent...",
     "prepack": "node -e \"const fs = require('node:fs'); fs.copyFileSync('../../README.md', 'README.md'); fs.copyFileSync('../../LICENSE', 'LICENSE');\"",
     "postpack": "node -e \"const fs = require('node:fs'); fs.rmSync('README.md', {force: true}); fs.rmSync('LICENSE', {force: true});\""
   },

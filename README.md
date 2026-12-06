@@ -1,7 +1,7 @@
 <a id="readme-top"></a>
 
 <div align="center">
-  <h1>@gamecrafters/agents</h1>
+  <h1>@gamecrafters/agent</h1>
 
   <p>
     Stateful AI agents with tool calling, session memory, evaluation, and
@@ -16,9 +16,9 @@
   <p>
     <a href="#usage">Usage</a>
     &middot;
-    <a href="https://github.com/gamecrafters-io/gamecrafters-agents-js/issues/new">Report a bug</a>
+    <a href="https://github.com/gamecrafters-io/gamecrafters-agent-js/issues/new">Report a bug</a>
     &middot;
-    <a href="https://github.com/gamecrafters-io/gamecrafters-agents-js/issues/new">Suggest a feature</a>
+    <a href="https://github.com/gamecrafters-io/gamecrafters-agent-js/issues/new">Suggest a feature</a>
   </p>
 </div>
 
@@ -55,7 +55,7 @@
 
 ## About The Project
 
-`@gamecrafters/agents` builds agents on OpenAI's chat completions API. An agent
+`@gamecrafters/agent` builds agents on OpenAI's chat completions API. An agent
 answers a query by asking the model, running the tools it calls, and asking
 again until the model replies without calling any. Each session remembers its
 conversation, and each run records the agent's state after every step, so you
@@ -97,7 +97,7 @@ Key features:
 1. Install the package, and Zod to describe tool arguments.
 
    ```sh
-   npm install @gamecrafters/agents zod
+   npm install @gamecrafters/agent zod
    ```
 
 2. Set your OpenAI API key in the environment.
@@ -113,7 +113,7 @@ Key features:
 Give an agent a tool and ask it a question:
 
 ```typescript
-import {Agent, tool} from '@gamecrafters/agents';
+import {Agent, tool} from '@gamecrafters/agent';
 import * as z from 'zod';
 
 const add = tool(({a, b}) => a + b, {
@@ -153,7 +153,7 @@ agent.resetSession('alice'); // Forgets them.
 Score a run against a test case:
 
 ```typescript
-import {AgentEvaluator} from '@gamecrafters/agents';
+import {AgentEvaluator} from '@gamecrafters/agent';
 
 const evaluator = new AgentEvaluator();
 const result = evaluator.evaluateTrajectory(
@@ -197,7 +197,7 @@ import {
   LLM,
   RAG,
   VectorStoreManager,
-} from '@gamecrafters/agents';
+} from '@gamecrafters/agent';
 
 const manager = new VectorStoreManager();
 const loader = new CorpusLoaderService(manager);
@@ -211,7 +211,7 @@ console.log(run.getFinalState()?.answer);
 Long-term memory keeps each user's facts and finds them by meaning:
 
 ```typescript
-import {LongTermMemory, MemoryFragment} from '@gamecrafters/agents';
+import {LongTermMemory, MemoryFragment} from '@gamecrafters/agent';
 
 // Creates the `long_term_memory` store, replacing any existing one.
 const memory = await LongTermMemory.create(manager);
@@ -268,9 +268,9 @@ This project is licensed under the MIT License.
 
 [Back to top](#readme-top)
 
-[npm-shield]: https://img.shields.io/npm/v/@gamecrafters/agents.svg?style=for-the-badge
-[npm-url]: https://www.npmjs.com/package/@gamecrafters/agents
-[node-shield]: https://img.shields.io/node/v/@gamecrafters/agents.svg?style=for-the-badge
-[issues-shield]: https://img.shields.io/github/issues/gamecrafters-io/gamecrafters-agents-js.svg?style=for-the-badge
-[issues-url]: https://github.com/gamecrafters-io/gamecrafters-agents-js/issues
-[license-shield]: https://img.shields.io/npm/l/@gamecrafters/agents.svg?style=for-the-badge
+[npm-shield]: https://img.shields.io/npm/v/@gamecrafters/agent.svg?style=for-the-badge
+[npm-url]: https://www.npmjs.com/package/@gamecrafters/agent
+[node-shield]: https://img.shields.io/node/v/@gamecrafters/agent.svg?style=for-the-badge
+[issues-shield]: https://img.shields.io/github/issues/gamecrafters-io/gamecrafters-agent-js.svg?style=for-the-badge
+[issues-url]: https://github.com/gamecrafters-io/gamecrafters-agent-js/issues
+[license-shield]: https://img.shields.io/npm/l/@gamecrafters/agent.svg?style=for-the-badge

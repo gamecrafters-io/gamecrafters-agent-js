@@ -6,7 +6,7 @@
 
 import {zodResponseFormat} from 'openai/helpers/zod';
 import * as z from 'zod';
-import type {AgentState} from './agents.js';
+import type {AgentState} from './agent.js';
 import {LLM} from './llm.js';
 import {AssistantMessage, type BaseMessage} from './messages.js';
 import {ZodOutputParser} from './parsers.js';

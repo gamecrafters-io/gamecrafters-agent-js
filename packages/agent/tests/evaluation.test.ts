@@ -1,6 +1,6 @@
 import {afterAll, beforeAll, describe, expect, it, vi} from 'vitest';
 import * as z from 'zod';
-import type {AgentState} from '../src/agents.js';
+import type {AgentState} from '../src/agent.js';
 import {AgentEvaluator, type TestCase} from '../src/evaluation.js';
 import {
   AssistantMessage,

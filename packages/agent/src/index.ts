@@ -1,5 +1,5 @@
-export {Agent} from './agents.js';
-export type {AgentOptions, AgentState} from './agents.js';
+export {Agent} from './agent.js';
+export type {AgentOptions, AgentState} from './agent.js';
 export {
   CorpusLoaderService,
   OpenAIEmbeddingFunction,
